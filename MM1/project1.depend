@@ -1,0 +1,16 @@
+# depslib dependency file v1.0
+1698805137 source:c:\users\amine\onedrive\desktop\vscode\6777\project1\src\event.cpp
+	"Event.h"
+
+1698848869 c:\users\amine\onedrive\desktop\vscode\6777\project1\include\event.h
+
+1698936961 source:c:\users\amine\onedrive\desktop\vscode\6777\project1\main.cpp
+	<iostream>
+	<malloc.h>
+	<time.h>
+	<stdlib.h>
+	<math.h>
+	<Event.h>
+	<queue>
+	<cmath>
+
